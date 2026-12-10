@@ -39,5 +39,53 @@
     </script>
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎯</text></svg>" />
   </head>
-  <body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body>
+  <body>
+    <div id="root">
+      <style>
+        #prepo-boot {
+          position: fixed; inset: 0; z-index: 9999;
+          display: flex; flex-direction: column; align-items: center; justify-content: center;
+          gap: 16px; padding: 24px;
+          background: radial-gradient(circle at top, #e0f2fe 0%, #f8fafc 55%, #ffffff 100%);
+          font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+          color: #0f172a;
+        }
+        html.dark #prepo-boot {
+          background: radial-gradient(circle at top, #0c192c 0%, #030712 65%, #000000 100%);
+          color: #f8fafc;
+        }
+        .prepo-logo {
+          width: 68px; height: 68px; border-radius: 20px;
+          display: flex; align-items: center; justify-content: center;
+          background: linear-gradient(135deg, #2563eb 0%, #0ea5e9 100%);
+          color: #ffffff; font-size: 32px; font-weight: 800;
+          box-shadow: 0 14px 32px -8px rgba(37, 99, 235, 0.45);
+          animation: prepoPulse 2s ease-in-out infinite;
+        }
+        .prepo-bar-wrap {
+          width: 200px; height: 4px; border-radius: 999px; overflow: hidden;
+          background: rgba(148, 163, 184, 0.25);
+        }
+        .prepo-bar {
+          width: 45%; height: 100%; border-radius: 999px;
+          background: linear-gradient(90deg, #2563eb, #38bdf8);
+          animation: prepoSlide 1.3s ease-in-out infinite;
+        }
+        @keyframes prepoPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.04); } }
+        @keyframes prepoSlide { 0% { transform: translateX(-100%); } 100% { transform: translateX(260%); } }
+      </style>
+      <div id="prepo-boot">
+        <div class="prepo-logo">P</div>
+        <div style="text-align:center;">
+          <div style="font-size:22px;font-weight:800;letter-spacing:-0.02em;">Prepo</div>
+          <div style="font-size:12px;font-weight:600;color:#0284c7;margin-top:2px;">Prepared by Avneesh</div>
+        </div>
+        <div class="prepo-bar-wrap"><div class="prepo-bar"></div></div>
+        <div style="font-size:12px;opacity:0.7;text-align:center;max-width:280px;line-height:1.5;">
+          Initializing your placement workspace — Aptitude, Coding, SQL &amp; Company Mocks
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>

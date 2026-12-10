@@ -9,7 +9,7 @@ router.use(requireAuth);
 
 const HIDE = '-correct -numericAnswer -tolerance -explanation -coding.referenceSolutions -coding.testCases -coding.edgeCases -coding.complexity -coding.top100 -sql';
 const listQ = z.object({
-  company: z.string().optional(), topic: z.string().optional(), difficulty: z.enum(['easy', 'medium', 'hard']).optional(), language: z.enum(['java', 'c', 'cpp', 'python']).optional(),
+  company: z.string().optional(), topic: z.string().optional(), difficulty: z.enum(['easy', 'medium', 'hard', 'advanced']).optional(), language: z.enum(['java', 'c', 'cpp', 'python']).optional(),
   status: z.enum(['solved', 'unsolved', 'attempted']).optional(), bookmarked: z.enum(['true', 'false']).optional(), collection: z.enum(['top100', 'beginner', 'intermediate', 'advanced']).optional(),
   q: z.string().max(100).optional(), page: z.coerce.number().int().min(1).default(1), limit: z.coerce.number().int().min(1).max(50).default(20),
 });
@@ -57,7 +57,7 @@ router.get('/', asyncHandler(async (req, res) => {
   if (p.company) f.companies = p.company; if (p.topic) f.topic = p.topic; if (p.difficulty) f.difficulty = p.difficulty;
   if (p.q) f.text = { $regex: escapeRegex(p.q), $options: 'i' };
   if (p.collection === 'top100') f['coding.top100'] = true;
-  if (p.collection === 'beginner') f.difficulty = 'easy'; if (p.collection === 'intermediate') f.difficulty = 'medium'; if (p.collection === 'advanced') f.difficulty = 'hard';
+  if (p.collection === 'beginner') f.difficulty = 'easy'; if (p.collection === 'intermediate') f.difficulty = 'medium'; if (p.collection === 'advanced') f.difficulty = { $in: ['hard', 'advanced'] };
   const subs = await CodingSubmission.find({ user: req.user._id }).select('question selfStatus language').lean();
   const attempted = [...new Set(subs.map((s) => String(s.question)))], solved = [...new Set(subs.filter((s) => s.selfStatus === 'solved').map((s) => String(s.question)))];
   const conds = [];

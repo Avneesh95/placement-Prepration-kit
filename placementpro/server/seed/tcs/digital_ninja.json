@@ -1,0 +1,362 @@
+[
+  {
+    "uid": "tcs-digi-quant-001",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_digital"
+    ],
+    "subject": "aptitude",
+    "topic": "number-series",
+    "subtopic": "Two-tier Alternating Difference Series",
+    "difficulty": "hard",
+    "type": "mcq_single",
+    "text": "Find the next term in the series: 7, 13, 27, 53, 97, 167, ?",
+    "options": [
+      "271",
+      "269",
+      "283",
+      "255"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Second differences of a sequence.\nSeries: 7, 13, 27, 53, 97, 167\nFirst differences:\n13 - 7 = 6\n27 - 13 = 14\n53 - 27 = 26\n97 - 53 = 44\n167 - 97 = 70\nSecond differences:\n14 - 6 = 8\n26 - 14 = 12\n44 - 26 = 18\n70 - 44 = 26\nThird differences:\n12 - 8 = 4\n18 - 12 = 6\n26 - 18 = 8\nNext third difference is 10.\nNext second difference = 26 + 10 = 36.\nNext first difference = 70 + 36 = 104.\nNext term = 167 + 104 = 271.\nShortcut: 7 + sum of differences yields 271.",
+    "estimatedSeconds": 85,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "number-series",
+      "hard",
+      "tcs_digital"
+    ]
+  },
+  {
+    "uid": "tcs-digi-tech-001",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_digital"
+    ],
+    "subject": "cs",
+    "topic": "algorithms",
+    "subtopic": "Greedy vs Dynamic Programming Activity Selection",
+    "difficulty": "hard",
+    "type": "mcq_single",
+    "text": "Why does the Greedy choice strategy (selecting activities sorted by finish time) yield an optimal solution for the Activity Selection Problem with identical weights, but fails if each activity has an arbitrary associated profit?",
+    "options": [
+      "Sorting by finish time maximizes the remaining time for subsequent non-overlapping activities, satisfying the greedy-choice property; variable profits violate the optimal substructure of local greedy choices and require dynamic programming.",
+      "Greedy choice property requires exponential time when profits are non-uniform.",
+      "Dynamic programming cannot solve the unweighted Activity Selection problem.",
+      "Finish times in weighted intervals cannot be sorted in polynomial time."
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Greedy choice property and Weighted Interval Scheduling.\nIn unweighted activity selection, choosing the earliest ending activity leaves maximum available time for future choices (matroid / exchange property).\nWhen activities have arbitrary weights (profits), a single high-profit activity may conflict with multiple short activities that finish early, making the local earliest-finish choice sub-optimal. The Weighted Interval Scheduling problem requires DP with binary search (O(N log N)).",
+    "estimatedSeconds": 75,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "algorithms",
+      "hard",
+      "tcs_digital"
+    ]
+  },
+  {
+    "uid": "tcs-ninja-quant-001",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_ninja"
+    ],
+    "subject": "aptitude",
+    "topic": "percentages",
+    "subtopic": "Basic Price and Consumption Inversion",
+    "difficulty": "easy",
+    "type": "mcq_single",
+    "text": "If the price of petrol increases by 25%, by what percentage must a car owner reduce petrol consumption so that the overall expenditure remains unchanged?",
+    "options": [
+      "20%",
+      "25%",
+      "16.67%",
+      "15%"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Invariant product rule (Price × Consumption = Expenditure).\nLet original Price = 100, Consumption = 100, Expenditure = 10,000.\nNew Price = 125.\nNew Consumption = 10,000 / 125 = 80.\nPercentage reduction = (100 - 80) / 100 × 100% = 20%.\nShortcut: R / (100 + R) × 100% = 25 / 125 × 100% = 1/5 × 100% = 20%.",
+    "estimatedSeconds": 45,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "percentages",
+      "easy",
+      "tcs_ninja"
+    ]
+  },
+  {
+    "uid": "tcs-ninja-rea-001",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_ninja"
+    ],
+    "subject": "reasoning",
+    "topic": "coding-decoding",
+    "subtopic": "Letter Shift by Constant Offset",
+    "difficulty": "easy",
+    "type": "mcq_single",
+    "text": "In a certain code language, \"SYSTEM\" is coded as \"TZTUFN\". How will \"MEMORY\" be coded in that same language?",
+    "options": [
+      "NFNPSZ",
+      "NFNPQZ",
+      "NEMPPS",
+      "NFNPTZ"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Constant positional shift (+1).\nS (+1) -> T\nY (+1) -> Z\nS (+1) -> T\nT (+1) -> U\nE (+1) -> F\nM (+1) -> N\nApplying +1 to MEMORY:\nM (+1) -> N\nE (+1) -> F\nM (+1) -> N\nO (+1) -> P\nR (+1) -> S\nY (+1) -> Z\nCode: NFNPSZ.",
+    "estimatedSeconds": 40,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "coding-decoding",
+      "easy",
+      "tcs_ninja"
+    ]
+  },
+  {
+    "uid": "tcs-digi-apt-003",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_digital"
+    ],
+    "subject": "aptitude",
+    "topic": "permutations-combinations",
+    "subtopic": "Grid Paths with Obstacles",
+    "difficulty": "hard",
+    "type": "mcq_single",
+    "text": "A robot is situated at top-left corner (0,0) of a 4x4 grid and can only move Right or Down. How many unique paths can it take to reach the bottom-right corner (3,3) without passing through the blocked cell at (1,1)?",
+    "options": [
+      "14",
+      "20",
+      "12",
+      "16"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Total paths in 4x4 grid from (0,0) to (3,3) without obstacles: needs 3 Down and 3 Right = 6!/(3!×3!) = 20.\nPaths passing through (1,1):\n- From (0,0) to (1,1): 1 Down, 1 Right = 2!/(1!×1!) = 2 paths.\n- From (1,1) to (3,3): 2 Down, 2 Right = 4!/(2!×2!) = 6 paths.\n- Paths through (1,1) = 2 × 6 = 12.\nNon-blocked paths = 20 - 12 = 14.",
+    "estimatedSeconds": 90,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "permutations-combinations",
+      "hard",
+      "tcs_digital"
+    ]
+  },
+  {
+    "uid": "tcs-digi-cs-003",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_digital"
+    ],
+    "subject": "cs",
+    "topic": "algorithms",
+    "subtopic": "Dynamic Programming vs Greedy Choice",
+    "difficulty": "hard",
+    "type": "mcq_single",
+    "text": "For the 0/1 Knapsack problem with N items and maximum weight W, why does a standard greedy approach by value-to-weight ratio fail to guarantee the optimal solution, whereas it guarantees optimality for Fractional Knapsack?",
+    "options": [
+      "In 0/1 Knapsack, items cannot be broken, so greedy choice may leave empty unfillable capacity that could have been filled by a more valuable combination of smaller items.",
+      "Greedy algorithms only work on tree-like graphs, not numerical values.",
+      "0/1 Knapsack lacks optimal substructure.",
+      "The value-to-weight ratio is non-linear in discrete problems."
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Greedy choice property.\nIn Fractional Knapsack, you can take arbitrary fractions of items, so greedy ratio selection fills 100% of the knapsack capacity with maximum density value.\nIn 0/1 Knapsack, leaving behind empty weight space that cannot fit whole items causes the greedy solution to fall behind dynamic programming.",
+    "estimatedSeconds": 60,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "algorithms",
+      "hard",
+      "tcs_digital"
+    ]
+  },
+  {
+    "uid": "tcs-digi-rea-003",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_digital"
+    ],
+    "subject": "reasoning",
+    "topic": "puzzles",
+    "subtopic": "Binary Logic Truth-Tellers and Liars",
+    "difficulty": "hard",
+    "type": "mcq_single",
+    "text": "On an island, inhabitants are either Knights (who always tell the truth) or Knaves (who always lie). A says: \"At least one of us is a Knave.\" What are A and B?",
+    "options": [
+      "A is a Knight and B is a Knave",
+      "Both are Knaves",
+      "Both are Knights",
+      "A is a Knave and B is a Knight"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Logical deduction:\nCase 1: Suppose A is a Knave (liar). Then A's statement \"At least one of us is a Knave\" must be FALSE. If it is false, neither of them is a Knave, meaning both are Knights. But that contradicts our assumption that A is a Knave!\nCase 2: Therefore, A must be a Knight (truth-teller). Since A is a Knight, A's statement is TRUE: \"At least one of us is a Knave.\" Since A is a Knight, B must be the Knave.\nConclusion: A is a Knight and B is a Knave.",
+    "estimatedSeconds": 75,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "puzzles",
+      "hard",
+      "tcs_digital"
+    ]
+  },
+  {
+    "uid": "tcs-ninja-apt-003",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_ninja"
+    ],
+    "subject": "aptitude",
+    "topic": "profit-loss",
+    "subtopic": "Successive Discounts",
+    "difficulty": "easy",
+    "type": "mcq_single",
+    "text": "A merchant offers two successive discounts of 20% and 10% on an article marked at Rs. 1000. What is the final selling price?",
+    "options": [
+      "Rs. 720",
+      "Rs. 700",
+      "Rs. 750",
+      "Rs. 680"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Step 1: First discount of 20% on 1000 = 1000 - 200 = Rs. 800.\nStep 2: Second discount of 10% on 800 = 800 - 80 = Rs. 720.\nShortcut: Equivalent discount = 20 + 10 - (20×10)/100 = 28%. Final SP = 1000 × (100 - 28)% = Rs. 720.",
+    "estimatedSeconds": 45,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "profit-loss",
+      "easy",
+      "tcs_ninja"
+    ]
+  },
+  {
+    "uid": "tcs-ninja-cs-003",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_ninja"
+    ],
+    "subject": "cs",
+    "topic": "java-basics",
+    "subtopic": "String Immutability and String Pool",
+    "difficulty": "easy",
+    "type": "mcq_single",
+    "text": "In Java, what is the output of the following comparison?\n\n```java\nString s1 = \"Hello\";\nString s2 = new String(\"Hello\");\nSystem.out.println((s1 == s2) + \" \" + s1.equals(s2));\n```",
+    "options": [
+      "false true",
+      "true true",
+      "false false",
+      "true false"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "In Java:\n- `==` checks reference equality (memory address). `s1` refers to the String Constant Pool object, while `s2` refers to a newly allocated heap object, so `s1 == s2` is false.\n- `equals()` compares character sequence contents. Both contain \"Hello\", so `s1.equals(s2)` is true.\nOutput: false true.",
+    "estimatedSeconds": 40,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "java-basics",
+      "easy",
+      "tcs_ninja"
+    ]
+  },
+  {
+    "uid": "tcs-ninja-eng-003",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_ninja"
+    ],
+    "subject": "english",
+    "topic": "articles",
+    "subtopic": "Vowel Sound vs Letter",
+    "difficulty": "easy",
+    "type": "mcq_single",
+    "text": "Choose the correct article for the blank: \"She has been working as ________ European union policy consultant for over ________ year.\"",
+    "options": [
+      "a, a",
+      "an, an",
+      "an, a",
+      "a, an"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Phonetic rule: Articles \"a\" and \"an\" are chosen based on pronunciation, not spelling.\n- \"European\" starts with a consonant 'Y' sound (/jʊərəˈpiːən/), requiring \"a\".\n- \"year\" starts with a consonant 'Y' glide (/jɪər/), requiring \"a\".\nThus, the correct pair is \"a, a\".",
+    "estimatedSeconds": 35,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "articles",
+      "easy",
+      "tcs_ninja"
+    ]
+  }
+]

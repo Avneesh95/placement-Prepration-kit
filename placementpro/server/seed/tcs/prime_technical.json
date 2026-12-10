@@ -1,0 +1,542 @@
+[
+  {
+    "uid": "tcs-prime-tech-001",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "cs",
+    "topic": "java-basics",
+    "subtopic": "Polymorphism and Static vs Dynamic Binding",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "What will be the exact console output of the following Java program?\n\nclass Parent {\n    static void display() { System.out.print(\"P_STATIC \"); }\n    void print() { System.out.print(\"P_INSTANCE \"); }\n}\nclass Child extends Parent {\n    static void display() { System.out.print(\"C_STATIC \"); }\n    void print() { System.out.print(\"C_INSTANCE \"); }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Parent obj = new Child();\n        obj.display();\n        obj.print();\n    }\n}",
+    "options": [
+      "P_STATIC C_INSTANCE ",
+      "C_STATIC C_INSTANCE ",
+      "P_STATIC P_INSTANCE ",
+      "Compilation Error"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Method Hiding vs Method Overriding in Java.\n1. `display()` is a `static` method. In Java, static methods are not overridden dynamically; they are hidden and bound at compile time based on the reference type.\nSince `obj` is declared as type `Parent`, `obj.display()` calls `Parent.display()`, printing `P_STATIC `.\n2. `print()` is an instance method. Instance methods use dynamic method dispatch (virtual invocation) at runtime based on the actual object instance on the heap (`new Child()`).\nTherefore, `obj.print()` resolves to `Child.print()`, printing `C_INSTANCE `.\nResult: `P_STATIC C_INSTANCE `.",
+    "estimatedSeconds": 80,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "java-basics",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-tech-002",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "cs",
+    "topic": "c-programming",
+    "subtopic": "Pointer Arithmetic and Dereference Precedence",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "What is the output of the following C code snippet?\n\n#include <stdio.h>\nint main() {\n    int arr[] = {10, 20, 30, 40, 50};\n    int *ptr = arr;\n    int val = *ptr++;\n    printf(\"%d %d\", val, *ptr);\n    return 0;\n}",
+    "options": [
+      "10 20",
+      "20 20",
+      "11 20",
+      "10 30"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Precedence and associativity of postfix increment `++` versus dereference `*`.\n1. The postfix `++` operator has higher precedence than the unary dereference `*` operator.\n2. Therefore, `*ptr++` is parsed as `*(ptr++)`.\n3. The postfix increment increments the pointer `ptr` so that it points to `arr[1]` (which is 20).\n4. However, the result of the postfix expression `ptr++` evaluates to the ORIGINAL address (pointing to `arr[0]`).\n5. Dereferencing that original address gives 10. Thus `val = 10`.\n6. After the statement completes, `ptr` points to 20. Hence `*ptr` evaluates to 20.\nOutput is `10 20`.",
+    "estimatedSeconds": 70,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "c-programming",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-tech-003",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "cs",
+    "topic": "complexity",
+    "subtopic": "Master Theorem for Recurrence Relations",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Consider an algorithm whose divide-and-conquer runtime recurrence is given by:\nT(n) = 8T(n/2) + Θ(n^3)\nWhat is the tight asymptotic time complexity of this algorithm?",
+    "options": [
+      "Θ(n^3 log n)",
+      "Θ(n^3)",
+      "Θ(n^(log_2 8)) = Θ(n^3)",
+      "Θ(n^2 log n)"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Master Theorem Case 2.\nGeneral form: T(n) = aT(n/b) + f(n)\nHere a = 8, b = 2, f(n) = n^3.\nCalculate n^(log_b a) = n^(log_2 8) = n^3.\nCompare f(n) with n^(log_b a):\nf(n) = Θ(n^3) and n^(log_b a) = n^3.\nSince f(n) = Θ(n^(log_b a)), Case 2 of the Master Theorem applies!\nCase 2 states that if f(n) = Θ(n^(log_b a) × log^k n) where k = 0, then T(n) = Θ(n^(log_b a) × log^(k+1) n).\nHere k = 0, so T(n) = Θ(n^3 × log n).\nResult: Θ(n^3 log n).",
+    "estimatedSeconds": 85,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "complexity",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-tech-004",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "cs",
+    "topic": "data-structures",
+    "subtopic": "Binary Search Tree Deletion and Inorder Successor",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "In a Binary Search Tree (BST) containing distinct integers, a node with two children is to be deleted. Which of the following statements is ALWAYS true regarding its inorder successor?",
+    "options": [
+      "The inorder successor has at most one child and that child (if it exists) must be a right child.",
+      "The inorder successor is always a leaf node with zero children.",
+      "The inorder successor may have both left and right children.",
+      "The inorder successor has at most one child and that child (if it exists) must be a left child."
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Properties of BST inorder successor.\n1. The inorder successor of a node with two children is the minimum node in its right subtree.\n2. To find the minimum in the right subtree, one traverses left until no further left child exists.\n3. Because it is the minimum node in that subtree, it CANNOT have a left child (if it had a left child, that left child would be smaller, contradicting minimality).\n4. However, it may possess a right child.\n5. Therefore, the inorder successor has at most one child, and any existing child must be a right child.",
+    "estimatedSeconds": 75,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "data-structures",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-tech-005",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "cs",
+    "topic": "dbms",
+    "subtopic": "Transaction Isolation Levels and Anomalies",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Which transaction isolation level in ANSI/ISO SQL prevents Dirty Reads and Non-Repeatable Reads, but may still permit Phantom Reads?",
+    "options": [
+      "Repeatable Read",
+      "Read Committed",
+      "Read Uncommitted",
+      "Serializable"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: ANSI SQL Isolation Levels & Concurrency Anomalies.\n1. Read Uncommitted: Permits Dirty Read, Non-Repeatable Read, Phantom Read.\n2. Read Committed: Prevents Dirty Read; permits Non-Repeatable Read and Phantom Read.\n3. Repeatable Read: Prevents Dirty Read and Non-Repeatable Read; permits Phantom Read (in standard ANSI SQL).\n4. Serializable: Prevents all three anomalies (Dirty Read, Non-Repeatable Read, and Phantom Read).\nTherefore, \"Repeatable Read\" is the exact level described.",
+    "estimatedSeconds": 65,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "dbms",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-cs-006",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "cs",
+    "topic": "java-basics",
+    "subtopic": "Java Memory Model and volatile semantics",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "In multi-threaded Java programming, which of the following guarantees does the 'volatile' keyword provide for a primitive variable?",
+    "options": [
+      "Visibility across threads and prevention of instruction reordering around the read/write (happens-before relationship), but NOT atomicity of compound operations like count++.",
+      "Full mutual exclusion and atomicity for all operations including increment (count++).",
+      "Locking of the object monitor associated with the variable during execution.",
+      "Automatic offloading of the variable to GPU registers."
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Java Memory Model (JMM) and volatile.\nDeclaring a variable `volatile` ensures:\n1. Visibility: Reads always read from main memory; writes write directly through to main memory.\n2. Ordering: It establishes a \"happens-before\" relationship by inserting memory barriers (LoadLoad, LoadStore, StoreStore, StoreLoad) that prevent the compiler and CPU from reordering instructions.\nHowever, `volatile` does NOT provide atomicity for non-atomic compound operations like `count++` (which consists of three bytecode instructions: read, modify, write). For atomicity, `AtomicInteger` or `synchronized` is required.",
+    "estimatedSeconds": 60,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "java-basics",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-cs-007",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "cs",
+    "topic": "collections",
+    "subtopic": "HashMap Rehashing and Collision Resolution",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "In Java 8 and later, what is the collision resolution mechanism in java.util.HashMap when the number of items in a single hash bucket exceeds the TREEIFY_THRESHOLD (8)?",
+    "options": [
+      "The linked list in the bucket converts into a Red-Black Tree (TreeMap node), reducing lookup time from O(n) to O(log n), provided table capacity is at least 64.",
+      "The entire HashMap immediately doubles in capacity and discards old entries.",
+      "An open addressing secondary hash probe is executed until an empty slot is located.",
+      "The HashMap throws a ConcurrentModificationException immediately."
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Java 8 HashMap treeification.\nIn Java 8+, when a single bucket's collision chain reaches TREEIFY_THRESHOLD (8) and the table capacity is at least MIN_TREEIFY_CAPACITY (64), the linked list `Node<K,V>` chain is transformed into a balanced Red-Black Tree (`TreeNode<K,V>`).\nThis ensures worst-case search and insertion performance in that bucket improves from O(n) to O(log n), providing defense against hash collision DOS attacks.",
+    "estimatedSeconds": 70,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "collections",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-cs-008",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "cs",
+    "topic": "dbms",
+    "subtopic": "Distributed Transactions and Two-Phase Commit",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "In distributed database systems using the Two-Phase Commit (2PC) protocol, what fatal vulnerability exists if the coordinator crashes permanently after nodes have entered the PREPARE/VOTE phase?",
+    "options": [
+      "Participant nodes that voted 'YES' can become indefinitely blocked (locked in doubt) waiting for the global commit/abort decision.",
+      "All database nodes immediately wipe their redo logs and rollback automatically without deadlock.",
+      "The database switches to eventual consistency without any lingering table row locks.",
+      "A new coordinator is automatically elected within zero milliseconds without network partition risk."
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Two-Phase Commit (2PC) blocking vulnerability.\nIn 2PC, once a cohort/participant votes YES in Phase 1 (Prepare), it promises to either commit or abort according to the coordinator's decree. It holds resource locks.\nIf the coordinator crashes before broadcasting the global COMMIT or ABORT in Phase 2, participants cannot unilaterally make a decision: committing might violate consistency if another node aborted, and aborting might violate consistency if the coordinator already told another node to commit.\nThus, 2PC is a blocking protocol. 3PC (Three-Phase Commit) or Paxos/Raft consensus was developed to address this coordinator crash vulnerability.",
+    "estimatedSeconds": 80,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "dbms",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-cs-009",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "cs",
+    "topic": "os",
+    "subtopic": "Virtual Memory and Page Replacement",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "What is Belady's Anomaly in operating system memory management?",
+    "options": [
+      "The phenomenon where increasing the number of allocated page frames results in an increase (rather than decrease) in the number of page faults under the FIFO page replacement algorithm.",
+      "The condition where a CPU thread consumes 100% of the cache due to false sharing in NUMA architectures.",
+      "The deadlock scenario resulting from circular wait on unpaged kernel memory.",
+      "The exponential degradation of disk I/O when swap space exceeds physical RAM."
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Belady's Anomaly.\nDiscovered by László Bélády in 1969, Belady's Anomaly is the counter-intuitive observation that under certain reference strings, allocating more physical page frames can actually cause more page faults when using the FIFO (First-In, First-Out) page replacement algorithm.\nStack algorithms (such as LRU and Optimal) do not suffer from Belady's Anomaly because the set of pages in an n-frame allocation is always a strict subset of the pages in an (n+1)-frame allocation.",
+    "estimatedSeconds": 60,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "os",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-cs-010",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "cs",
+    "topic": "networks",
+    "subtopic": "TCP Congestion Control and Slow Start",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "During TCP communication, what triggers the transition from the Slow Start phase to the Congestion Avoidance phase?",
+    "options": [
+      "The Congestion Window (cwnd) reaches or exceeds the Slow Start Threshold (ssthresh).",
+      "The sender receives an HTTP 429 Too Many Requests response header.",
+      "The round-trip time (RTT) drops below 1 millisecond.",
+      "The receiver buffer becomes 100% empty."
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: TCP Congestion Control (RFC 5681).\nIn TCP Slow Start, cwnd begins at an initial value (e.g. 1-10 MSS) and increases exponentially (doubling every RTT upon receipt of ACKs).\nOnce `cwnd >= ssthresh`, TCP transitions to Congestion Avoidance, where cwnd grows linearly (approximately 1 MSS per RTT) using Additive Increase Multiplicative Decrease (AIMD) to probe for available bandwidth safely.",
+    "estimatedSeconds": 65,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "networks",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-cs-011",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "cs",
+    "topic": "algorithms",
+    "subtopic": "Graph Algorithms and Negative Cycles",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Which single-source shortest path algorithm correctly detects negative-weight cycles in a directed graph, and what is its standard time complexity for a graph with V vertices and E edges?",
+    "options": [
+      "Bellman-Ford algorithm; O(V × E)",
+      "Dijkstra's algorithm with binary heap; O(E log V)",
+      "Floyd-Warshall algorithm; O(V²)",
+      "Prim's algorithm with Fibonacci heap; O(V log V + E)"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Shortest path in graphs with negative edge weights.\n- Bellman-Ford algorithm relaxes all E edges V-1 times. A V-th relaxation cycle will further decrease the distance of some vertex if and only if a reachable negative-weight cycle exists.\n- Time complexity is O(V × E).\n- Dijkstra's algorithm fails on graphs with negative edge weights because greedy selection assumes edge relaxation is monotonically non-decreasing.\n- Floyd-Warshall is all-pairs shortest path in O(V³).",
+    "estimatedSeconds": 60,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "algorithms",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-cs-012",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "cs",
+    "topic": "data-structures",
+    "subtopic": "Trie and Suffix Structures",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "What is the optimal time complexity to search for a word of length L in a standard Trie data structure containing N words with alphabet size Σ?",
+    "options": [
+      "O(L)",
+      "O(N × L)",
+      "O(log N + L)",
+      "O(L × log Σ)"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Trie search performance.\nIn a standard Trie, each node contains an array or pointer map of outgoing edges indexed directly by the alphabet character (e.g., `children[c - 'a']`).\nTraversing each character of the search word takes O(1) pointer dereference time.\nTherefore, looking up whether a word of length L exists in the Trie takes strictly O(L) time, completely independent of the total number of words N stored in the Trie.",
+    "estimatedSeconds": 50,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "data-structures",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-cs-013",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "cs",
+    "topic": "c-programming",
+    "subtopic": "Struct Padding and Data Alignment",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "On a standard 64-bit architecture with 4-byte int, 8-byte pointer, and natural boundary alignment rules, what is sizeof(struct Node) in C?\n\n```c\nstruct Node {\n    char a;\n    int b;\n    char c;\n    double *ptr;\n};\n```",
+    "options": [
+      "24 bytes",
+      "14 bytes",
+      "16 bytes",
+      "32 bytes"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Structure padding and memory alignment.\nOn 64-bit systems:\n- `char a`: offset 0 (1 byte). 3 bytes padding added so `int b` aligns to a 4-byte multiple.\n- `int b`: offset 4 (4 bytes). Total so far = 8 bytes.\n- `char c`: offset 8 (1 byte). 7 bytes padding added so `double *ptr` (an 8-byte pointer) aligns to an 8-byte boundary.\n- `double *ptr`: offset 16 (8 bytes). Total = 24 bytes.\n- Largest member alignment requirement is 8 bytes (`double *ptr`). Since 24 is a multiple of 8, no tail padding is needed.\nTotal size = 24 bytes.",
+    "estimatedSeconds": 75,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "c-programming",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-cs-014",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "cs",
+    "topic": "exception-handling",
+    "subtopic": "Java Exception Hierarchy and finally guarantees",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Consider the following Java code snippet:\n\n```java\npublic static int test() {\n    try {\n        return 10;\n    } finally {\n        return 20;\n    }\n}\n```\n\nWhat value is returned by the method `test()`?",
+    "options": [
+      "20, because a return statement inside a finally block overrides any prior return statement or unhandled exception in the try/catch block.",
+      "10, because the try block has already completed its return computation.",
+      "A compilation error: unreachable code in finally block.",
+      "An IllegalStateException is thrown at runtime."
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Java try-finally return semantics.\nIn Java, the `finally` block is guaranteed to execute whenever control leaves the `try` block.\nIf the `finally` block executes a `return` (or throws an exception), it abruptly terminates and completely discards any pending return value or pending exception from the `try` block.\nTherefore, the method returns 20.\nNote: Writing `return` inside a `finally` block is an antipattern (flagged by linters/SonarQube) because it suppresses exceptions and alters program flow unexpectedly.",
+    "estimatedSeconds": 45,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "exception-handling",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-cs-015",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "cs",
+    "topic": "complexity",
+    "subtopic": "Amortized Complexity Analysis",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "In dynamic array resizing (such as Java's `ArrayList` which grows by 1.5x, or C++ `std::vector` which grows by 2x when full), what is the amortized time complexity of N consecutive `add()` / `push_back()` operations?",
+    "options": [
+      "O(1) amortized per operation; total O(N) for N operations.",
+      "O(N) amortized per operation; total O(N²) for N operations.",
+      "O(log N) amortized per operation.",
+      "O(N log N) total operations."
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Amortized complexity and accounting/potential method.\nWhile an occasional resizing step requires allocating a larger array and copying all k existing elements (taking O(k) work), resizing occurs exponentially less frequently as the array grows.\nSumming the copy work: 1 + 2 + 4 + 8 + ... + N = 2N - 1 = O(N) total copying work across all N insertions.\nDividing total work O(N) by N insertions yields O(1) amortized cost per operation.",
+    "estimatedSeconds": 55,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "complexity",
+      "advanced",
+      "tcs_prime"
+    ]
+  }
+]

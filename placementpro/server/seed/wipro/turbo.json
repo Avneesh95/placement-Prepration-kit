@@ -1,0 +1,110 @@
+[
+  {
+    "uid": "wipro-turbo-quant-001",
+    "companies": [
+      "wipro"
+    ],
+    "targetRoles": [
+      "wipro_turbo"
+    ],
+    "subject": "aptitude",
+    "topic": "ratio-proportion",
+    "subtopic": "Proportional Coins in a Bag",
+    "difficulty": "medium",
+    "type": "mcq_single",
+    "text": "A bag contains 50p, 25p, and 10p coins in the ratio 5 : 9 : 4, amounting to a total value of Rs. 206. Find the number of 50p coins in the bag.",
+    "options": [
+      "200",
+      "180",
+      "250",
+      "360"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Coin value conversion to rupees.\nLet number of coins be 5x, 9x, and 4x.\nValue of 50p coins = 5x × 0.50 = 2.5x rupees.\nValue of 25p coins = 9x × 0.25 = 2.25x rupees.\nValue of 10p coins = 4x × 0.10 = 0.40x rupees.\nTotal value = 2.5x + 2.25x + 0.40x = 5.15x rupees.\nGiven total value = Rs. 206.\n5.15x = 206 => x = 206 / 5.15 = 40.\nNumber of 50p coins = 5x = 5 × 40 = 200.",
+    "estimatedSeconds": 65,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "ratio-proportion",
+      "medium",
+      "wipro_turbo"
+    ]
+  },
+  {
+    "uid": "wipro-cs-003",
+    "companies": [
+      "wipro"
+    ],
+    "targetRoles": [
+      "wipro_turbo"
+    ],
+    "subject": "cs",
+    "topic": "oop",
+    "subtopic": "Diamond Problem and Default Interface Methods",
+    "difficulty": "medium",
+    "type": "mcq_single",
+    "text": "How does Java 8 resolve the Diamond Problem when a class implements two interfaces that both provide a default method with the exact same signature?",
+    "options": [
+      "The implementing class fails to compile unless it explicitly overrides the conflicting method and specifies which interface implementation to invoke (e.g. InterfaceA.super.method()).",
+      "Java automatically picks the interface that was listed first in the 'implements' clause.",
+      "The JVM randomly chooses one implementation at class loading time.",
+      "Both methods execute concurrently using virtual threads."
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Java 8 multiple inheritance of behavior:\nWhen two interfaces define default methods with identical signatures, Java requires the implementing class to resolve the ambiguity manually by overriding the method.\nInside the override, the developer can provide new logic or delegate explicitly via `InterfaceA.super.methodName()`. Failing to override causes a compilation error.",
+    "estimatedSeconds": 60,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "oop",
+      "medium",
+      "wipro_turbo"
+    ]
+  },
+  {
+    "uid": "wipro-apt-003",
+    "companies": [
+      "wipro"
+    ],
+    "targetRoles": [
+      "wipro_nlth"
+    ],
+    "subject": "aptitude",
+    "topic": "ages",
+    "subtopic": "Father and Son Age Problem",
+    "difficulty": "easy",
+    "type": "mcq_single",
+    "text": "A father is 4 times as old as his son. In 20 years, he will be twice as old as his son. What is the present age of the father?",
+    "options": [
+      "40 years",
+      "36 years",
+      "48 years",
+      "32 years"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Let son's present age = s. Father's present age = 4s.\nIn 20 years: (4s + 20) = 2(s + 20).\n4s + 20 = 2s + 40  =>  2s = 20  =>  s = 10.\nFather's present age = 4 × 10 = 40 years.\nCheck: In 20 years, son is 30, father is 60 (exactly double).",
+    "estimatedSeconds": 45,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "ages",
+      "easy",
+      "wipro_nlth"
+    ]
+  }
+]

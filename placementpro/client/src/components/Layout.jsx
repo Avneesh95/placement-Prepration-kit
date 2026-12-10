@@ -25,6 +25,7 @@ import {
   FileDown,
   ShieldCheck,
   Trash2,
+  Zap,
 } from 'lucide-react';
 import { useAuth } from '../lib/auth';
 import { api } from '../lib/api';
@@ -45,6 +46,7 @@ const NAV_GROUPS = [
     title: 'PRACTICE ARENA',
     items: [
       { to: '/practice', name: 'Practice Questions', icon: BookOpen },
+      { to: '/advanced', name: 'Advanced / Prime Prep', icon: Zap },
       { to: '/mocks', name: 'Mock Tests', icon: Timer },
       { to: '/coding', name: 'Coding Arena', icon: Code2 },
       { to: '/sql', name: 'SQL Lab', icon: Database },
@@ -292,16 +294,12 @@ export default function Layout() {
                 {group.items.map((item) => {
                   const Icon = item.icon;
                   const active = isItemActive(item);
-                  const isOrangeDot = item.name.includes('Revision') || item.name.includes('Coding');
                   return (
                     <NavLink key={item.name} to={item.to} className={linkClass(item)}>
                       <div className="flex items-center gap-3 min-w-0">
                         <Icon className={`h-4 w-4 shrink-0 transition-transform ${active ? 'text-sky-600 dark:text-sky-300' : 'text-slate-500 group-hover:text-sky-600 dark:text-gray-400 dark:group-hover:text-sky-400'}`} />
                         <span className="truncate">{item.name}</span>
                       </div>
-                      {isOrangeDot && (
-                        <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-orange-500 ring-2 ring-orange-500/20" />
-                      )}
                     </NavLink>
                   );
                 })}

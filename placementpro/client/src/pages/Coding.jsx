@@ -154,6 +154,7 @@ export function CodingList() {
             <option value="easy">Easy</option>
             <option value="medium">Medium</option>
             <option value="hard">Hard</option>
+            <option value="advanced">Advanced (Prime)</option>
           </select>
 
           <select
@@ -220,7 +221,9 @@ export function CodingList() {
                     ) : null}
                     <Badge
                       tone={
-                        q.difficulty === 'hard'
+                        q.difficulty === 'advanced'
+                          ? 'purple'
+                          : q.difficulty === 'hard'
                           ? 'red'
                           : q.difficulty === 'medium'
                           ? 'amber'

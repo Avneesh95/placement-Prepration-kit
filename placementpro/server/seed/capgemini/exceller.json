@@ -1,0 +1,146 @@
+[
+  {
+    "uid": "capg-exc-tech-001",
+    "companies": [
+      "capgemini"
+    ],
+    "targetRoles": [
+      "capgemini_exceller"
+    ],
+    "subject": "cs",
+    "topic": "java-basics",
+    "subtopic": "String Immobility and String Pool",
+    "difficulty": "medium",
+    "type": "mcq_single",
+    "text": "Consider the following Java code:\nString s1 = \"Placement\";\nString s2 = new String(\"Placement\");\nString s3 = s2.intern();\nSystem.out.println((s1 == s2) + \" \" + (s1 == s3));\nWhat will be printed?",
+    "options": [
+      "false true",
+      "true true",
+      "false false",
+      "true false"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Java String Pool and intern() method.\n1. `s1` is a string literal placed in the String Constant Pool.\n2. `s2` is created using `new String(...)`, creating a new distinct object on the heap outside the pool. Therefore `s1 == s2` is false (different references).\n3. `s2.intern()` searches the pool for a string with value \"Placement\" and returns the canonical pool reference, which is `s1`. Hence `s3` refers to `s1`.\n4. Therefore `s1 == s3` is true.\nOutput: `false true`.",
+    "estimatedSeconds": 60,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "java-basics",
+      "medium",
+      "capgemini_exceller"
+    ]
+  },
+  {
+    "uid": "capg-exc-rea-001",
+    "companies": [
+      "capgemini"
+    ],
+    "targetRoles": [
+      "capgemini_exceller"
+    ],
+    "subject": "reasoning",
+    "topic": "non-verbal",
+    "subtopic": "Rotational Symmetry & Grid Pattern",
+    "difficulty": "medium",
+    "type": "mcq_single",
+    "text": "In a 3x3 symbol transformation puzzle, every figure is rotated 90 degrees clockwise and its internal shading is inverted at each consecutive horizontal step. If the first box contains an unshaded arrow pointing North, what does the third box in the same row contain?",
+    "options": [
+      "An unshaded arrow pointing South",
+      "A shaded arrow pointing South",
+      "An unshaded arrow pointing East",
+      "A shaded arrow pointing West"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Multi-step geometric transformation.\nInitial: Unshaded arrow pointing North.\nStep 1 (Box 2): Rotated 90° clockwise -> points East; shading inverted -> Shaded arrow pointing East.\nStep 2 (Box 3): Rotated another 90° clockwise -> points South; shading inverted back -> Unshaded arrow pointing South.\nResult: An unshaded arrow pointing South.",
+    "estimatedSeconds": 55,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "non-verbal",
+      "medium",
+      "capgemini_exceller"
+    ]
+  },
+  {
+    "uid": "capg-cs-003",
+    "companies": [
+      "capgemini"
+    ],
+    "targetRoles": [
+      "capgemini_exceller"
+    ],
+    "subject": "cs",
+    "topic": "c-programming",
+    "subtopic": "Bitwise Operators and Masking",
+    "difficulty": "hard",
+    "type": "mcq_single",
+    "text": "What does the C expression `(n & (n - 1)) == 0 && n > 0` evaluate to?",
+    "options": [
+      "Returns 1 (true) if and only if n is a positive power of 2.",
+      "Returns 1 if n is an odd number.",
+      "Computes the greatest common divisor of n and n-1.",
+      "Checks whether n has an even number of set bits."
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Bitwise trick: `n & (n - 1)` clears the lowest set bit of n.\nIf n is a power of 2 (e.g. 8 = 1000 in binary), it has exactly one set bit. Clearing it produces 0.\nFor any non-power of 2 (e.g. 6 = 110 in binary), 6 & 5 = 110 & 101 = 100 != 0.\nCombined with `n > 0` (to exclude 0), this condition accurately checks whether n is an exact power of 2.",
+    "estimatedSeconds": 50,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "c-programming",
+      "hard",
+      "capgemini_exceller"
+    ]
+  },
+  {
+    "uid": "capg-rea-003",
+    "companies": [
+      "capgemini"
+    ],
+    "targetRoles": [
+      "capgemini_analyst"
+    ],
+    "subject": "reasoning",
+    "topic": "coding-decoding",
+    "subtopic": "Matrix Pattern and Letter Substitution",
+    "difficulty": "medium",
+    "type": "mcq_single",
+    "text": "In a certain code, SYSTEM is written as SYSMET, and NEARER is written as AENRER. How is FRACTION written in that code?",
+    "options": [
+      "CARFNOIT",
+      "CARFTION",
+      "ARFCNOIT",
+      "FRACNOIT"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Rule pattern: Divide the word into two equal halves and reverse each half.\n- SYSTEM (6 letters): SYS | TEM -> reversed: SYS | MET -> SYSMET.\n- NEARER (6 letters): NEA | RER -> reversed: AEN | RER -> AENRER.\n- FRACTION (8 letters): FRAC | TION -> reversed: CARF | NOIT -> CARFNOIT.",
+    "estimatedSeconds": 55,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "coding-decoding",
+      "medium",
+      "capgemini_analyst"
+    ]
+  }
+]

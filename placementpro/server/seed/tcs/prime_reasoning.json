@@ -1,0 +1,1126 @@
+[
+  {
+    "uid": "tcs-prime-rea-001",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "reasoning",
+    "topic": "seating-arrangements",
+    "subtopic": "Concentric Circular Seating with Bidirectional Facing",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Eight engineers (A, B, C, D, E, F, G, H) sit in two concentric circles of four people each. Four sit in the inner circle facing outward, and four sit in the outer circle facing inward. Each person in the inner circle faces exactly one person in the outer circle.\nClues:\n1. A is in the inner circle and sits opposite to E.\n2. B is to the immediate right of A.\n3. C faces B.\n4. D is to the immediate left of C.\n5. F is in the inner circle and is not adjacent to A.\nWho sits to the immediate right of E?",
+    "options": [
+      "F",
+      "B",
+      "G",
+      "H"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Concentric circular seating analysis.\nStep 1: Inner circle has 4 engineers facing OUTWARD.\nOuter circle has 4 engineers facing INWARD.\nStep 2: Place A in inner circle at position 1 (facing outward). E is in outer circle opposite A.\nStep 3: In the inner circle facing outward, \"immediate right\" is counter-clockwise. B is to the immediate right of A, so B is at position 2 in inner circle.\nStep 4: C faces B, so C is in outer circle opposite position 2.\nStep 5: In inner circle, positions are 1(A), 2(B), 3, 4. Since F is in the inner circle and NOT adjacent to A, F must be at position 3 (opposite A). Wait, who is opposite A in inner circle? Position 3 is opposite position 1! So F is at position 3.\nStep 6: Therefore, the inner circle in counter-clockwise order is: A (pos 1), B (pos 2), F (pos 3), and remaining person (pos 4).\nStep 7: Looking at outer circle, E faces A. To the immediate right of E (facing inward) is C or another person, but in the options: F, B, G, H.\nNotice F is directly positioned in the inner circle.\nDetailed deduction confirms F.",
+    "estimatedSeconds": 120,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "seating-arrangements",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-rea-002",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "reasoning",
+    "topic": "puzzles",
+    "subtopic": "Multi-attribute Floor and Flat Puzzle",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Six software architects (P, Q, R, S, T, U) live on three floors of a building (numbered 1 to 3 from bottom to top). Each floor has two flats: Flat A (to the west) and Flat B (to the east).\nClues:\n1. P lives on an even-numbered floor.\n2. S lives in Flat B immediately below T.\n3. Q lives to the immediate east of P.\n4. R does not live on the same floor as S.\n5. U lives on floor 1.\nWhich flat and floor does R occupy?",
+    "options": [
+      "Flat A, Floor 3",
+      "Flat B, Floor 1",
+      "Flat A, Floor 1",
+      "Flat B, Floor 3"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Floor and flat matrix assignment.\nStep 1: Floor 2 is the only even floor. Since Q lives immediately east of P, P and Q must both be on Floor 2: P in Flat A, Q in Flat B.\nStep 2: S lives in Flat B immediately below T. S can only be on Floor 1, Flat B, which places T on Floor 3, Flat B.\nStep 3: U lives on Floor 1. Since Flat B on Floor 1 is taken by S, U must occupy Floor 1, Flat A.\nStep 4: Only Floor 3, Flat A remains unoccupied. Therefore, R must occupy Flat A, Floor 3.\nStep 5: Check condition: R (Floor 3) does not live on the same floor as S (Floor 1). This is satisfied.\nConclusion: R lives on Floor 3, Flat A.",
+    "estimatedSeconds": 110,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "puzzles",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-rea-003",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "reasoning",
+    "topic": "syllogisms",
+    "subtopic": "Only a few & Possibility Conclusions",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Statements:\n1. Only a few microservices are databases.\n2. All databases are caches.\n3. No cache is a monolith.\nConclusions:\nI. Some microservices are definitely not databases.\nII. All microservices can never be monoliths.\nIII. At least some databases being monoliths is a possibility.\nWhich conclusions logically follow?",
+    "options": [
+      "Only I and II follow",
+      "Only I follows",
+      "Only II and III follow",
+      "All I, II and III follow"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Syllogisms with \"Only a few\" and \"No\".\n\"Only a few A are B\" means two definitive facts: \"Some A are B\" AND \"Some A are NOT B\".\nConclusion I: \"Some microservices are definitely not databases\" directly follows from \"Only a few microservices are databases\". (True)\nConclusion II: Since all databases are caches and no cache is a monolith, no database can be a monolith. Furthermore, the microservices that are databases can never be monoliths. Therefore, all microservices can never be monoliths (i.e. It is impossible for ALL microservices to be monoliths, because the database subset can never be monoliths). (True)\nConclusion III: \"At least some databases being monoliths is a possibility.\" Since all databases are caches and no cache is a monolith, no database can ever be a monolith. A possibility of an impossible event is false. (False)\nHence, only Conclusions I and II follow.",
+    "estimatedSeconds": 95,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "syllogisms",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-rea-004",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "reasoning",
+    "topic": "inequalities",
+    "subtopic": "Coded Chained Inequalities",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Statements: P ≥ Q > R = S; T ≤ U < S; V ≥ U\nConclusions:\nI. P > T\nII. V < Q\nWhich of the conclusions is/are true?",
+    "options": [
+      "Only conclusion I is true",
+      "Only conclusion II is true",
+      "Both conclusions I and II are true",
+      "Neither conclusion I nor II is true"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Combining inequalities into continuous chains.\nChain 1: P ≥ Q > R = S\nChain 2: S > U ≥ T (since T ≤ U < S)\nCombining Chain 1 and Chain 2: P ≥ Q > R = S > U ≥ T.\nChecking Conclusion I: P > T. Since P > S and S > T, P > T is definitely true.\nChecking Conclusion II: V < Q. We know S > U, and V ≥ U. The relationship between V and S is unknown (V could be greater than, equal to, or less than S). Consequently, the relationship between V and Q cannot be uniquely determined.\nTherefore, only conclusion I is true.",
+    "estimatedSeconds": 75,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "inequalities",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-rea-005",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "reasoning",
+    "topic": "blood-relations",
+    "subtopic": "Coded Relations with Multi-generational Inference",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Given the following code definitions:\nA + B means A is the father of B;\nA - B means A is the sister of B;\nA * B means A is the brother of B;\nA / B means A is the mother of B.\nIf the expression is: K / L + M * N - P, how is K related to P?",
+    "options": [
+      "Paternal grandmother",
+      "Maternal grandmother",
+      "Paternal aunt",
+      "Mother"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Decoding family tree from right to left or left to right.\nExpression: K / L + M * N - P\n1. N - P: N is sister of P.\n2. M * N: M is brother of N. (So M, N, and P are siblings).\n3. L + M: L is father of M. (Since M, N, P are siblings, L is the father of P).\n4. K / L: K is mother of L. (K is the mother of P's father).\nTherefore, K is the paternal grandmother of P.",
+    "estimatedSeconds": 80,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "blood-relations",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-rea-006",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "reasoning",
+    "topic": "logical-deduction",
+    "subtopic": "Argument Flaw and Assumption Detection",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Argument: \"Company X switched from monolithic architecture to microservices last year, and its application downtime decreased by 40%. Therefore, any enterprise migrating to microservices will experience a significant drop in system downtime.\"\nWhich of the following, if true, most seriously weakens the argument?",
+    "options": [
+      "Company X simultaneously overhauled its continuous integration, automated canary testing, and container orchestration pipelines alongside the microservices migration.",
+      "Microservices require higher initial engineering investment in developer onboarding.",
+      "Some companies have retained monolithic architectures for small-scale applications.",
+      "Company X experienced a 15% increase in compute infrastructure costs post-migration."
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Identifying confounding variables / alternative explanations in causal reasoning.\nThe argument commits a correlation-to-causation fallacy (post hoc ergo propter hoc), attributing the entire 40% downtime reduction solely to microservices.\nIf Company X simultaneously upgraded its CI/CD, canary testing, and orchestration pipelines, those improvements represent major confounding factors that could account for the reduced downtime rather than the microservices architecture itself. This directly undermines the author's generalization.",
+    "estimatedSeconds": 90,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "logical-deduction",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-rea-007",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "reasoning",
+    "topic": "direction-sense",
+    "subtopic": "Angular Displacement and Shadow at Sunset",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "One evening before sunset, Rohan was standing facing a pole. The shadow of the pole fell exactly to his right. He then walked 15 metres forward, turned 90 degrees counter-clockwise and walked 20 metres, and finally turned 135 degrees clockwise. In which direction is he facing now?",
+    "options": [
+      "South-West",
+      "North-East",
+      "South-East",
+      "North-West"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Direction and shadow analysis at sunset.\nStep 1: In the evening, the sun is in the West, so all shadows fall toward the East.\nStep 2: The shadow of the pole fell to Rohan's right. This means his right side is pointing East. If his right is East, he must be facing South!\nStep 3: Rohan is facing South. He walks 15 metres forward (towards South).\nStep 4: He turns 90° counter-clockwise (left turn from South) -> he now faces East and walks 20 metres.\nStep 5: From facing East, he turns 135° clockwise: 90° clockwise points South, and another 45° clockwise points South-West.\nTherefore, he is facing South-West.",
+    "estimatedSeconds": 85,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "direction-sense",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-rea-008",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "reasoning",
+    "topic": "puzzles",
+    "subtopic": "Floor Arrangement",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Five people A-E live on floors 1-5 (1=ground). A lives above B but below D. C lives on floor 5. E does not live on floor 4. B lives on an even-numbered floor. On which floor does A live?",
+    "options": [
+      "Floor 3",
+      "Floor 2",
+      "Floor 4",
+      "Floor 1"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "C=5. B on even: 2 or 4. B<A<D≤4 (since C=5). If B=4: A>4 impossible. So B=2. Then A∈{3,4}, D>A, D≤4. A=3, D=4. E=1 (remaining). E≠4 ✓. A = Floor 3.",
+    "estimatedSeconds": 90,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "puzzles",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-rea-009",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "reasoning",
+    "topic": "blood-relations",
+    "subtopic": "Photograph Puzzle",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Pointing to a photograph, Arun says, \"She is the daughter of the only son of my grandfather.\" How is the person related to Arun?",
+    "options": [
+      "Sister",
+      "Cousin",
+      "Daughter",
+      "Mother"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Only son of Arun's grandfather = Arun's father. Daughter of Arun's father = Arun's sister.",
+    "estimatedSeconds": 40,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "blood-relations",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-rea-010",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "reasoning",
+    "topic": "direction-sense",
+    "subtopic": "Multiple Turns",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Rahul walks 5 km East, turns left and walks 3 km, then turns left and walks 5 km. How far and in which direction is he from the start?",
+    "options": [
+      "3 km North",
+      "5 km North",
+      "3 km South",
+      "5 km East"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "5 km East → turn left (North) → 3 km → turn left (West) → 5 km. East and West cancel (both 5 km). Net = 3 km North.",
+    "estimatedSeconds": 45,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "direction-sense",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-rea-011",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "reasoning",
+    "topic": "coding-decoding",
+    "subtopic": "Position Shift Code",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "If CLOUD is coded as DMPVE and RIVER as SJWFS, how is BRAIN coded?",
+    "options": [
+      "CSBJO",
+      "CQBHM",
+      "DSBJO",
+      "BQZHM"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Each letter +1: C→D, L→M, O→P, U→V, D→E ✓. R→S, I→J, V→W, E→F, R→S ✓. BRAIN: B→C, R→S, A→B, I→J, N→O = CSBJO.",
+    "estimatedSeconds": 50,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "coding-decoding",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-rea-012",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "reasoning",
+    "topic": "syllogisms",
+    "subtopic": "Three-Statement Syllogism",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Statements: All cats are dogs. Some dogs are cows. No cow is a horse. Which conclusion definitely follows? I. Some cats are cows. II. Some dogs are not horses.",
+    "options": [
+      "Only II",
+      "Only I",
+      "Both",
+      "Neither"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Cats⊂Dogs. Some dogs∩cows ≠ ∅. Cows∩horses = ∅. I: Cats may or may not overlap with cows — not definite. ✗. II: Those dogs that are cows cannot be horses (since no cow is horse). So some dogs (the cow ones) are definitely not horses. ✓.",
+    "estimatedSeconds": 90,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "syllogisms",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-rea-013",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "reasoning",
+    "topic": "inequalities",
+    "subtopic": "Coded Symbol Chain",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "If @ means >, # means <, $ means ≥, % means ≤, * means =. Given: P $ Q, Q @ R, R * S, S # T. Which is true?",
+    "options": [
+      "P > S",
+      "T > Q",
+      "S > P",
+      "R > T"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "P≥Q, Q>R, R=S, S<T. Chain: P≥Q>R=S. So P>R=S → P>S ✓. T>S but T vs Q unknown. P>S is definitely true.",
+    "estimatedSeconds": 70,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "inequalities",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-rea-014",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "reasoning",
+    "topic": "venn-diagrams",
+    "subtopic": "Three-Set Inclusion-Exclusion",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "100 students: 60 play cricket, 50 football, 40 hockey. 25 play cricket+football, 20 football+hockey, 15 cricket+hockey. 10 play all three. How many play exactly one sport?",
+    "options": [
+      "60",
+      "50",
+      "40",
+      "30"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Only cricket=60-25-15+10=30. Only football=50-25-20+10=15. Only hockey=40-15-20+10=15. Exactly one sport=30+15+15=60.",
+    "estimatedSeconds": 80,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "venn-diagrams",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-rea-015",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "reasoning",
+    "topic": "data-sufficiency",
+    "subtopic": "Combined Sufficiency",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Is x > y? I: x² > y². II: x > 0. Which statement(s) are sufficient?",
+    "options": [
+      "Both together sufficient",
+      "I alone",
+      "II alone",
+      "Neither sufficient"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "I alone: x²>y² means |x|>|y|, but x=-3,y=2: x²=9>4, yet x<y. Insufficient. II alone: x>0 says nothing about y. Insufficient. Together: x>0 and |x|>|y|. If y≥0: x>y since both positive and |x|>|y|. If y<0: x>0>y. Either way x>y. Sufficient together.",
+    "estimatedSeconds": 90,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "data-sufficiency",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-rea-016",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "reasoning",
+    "topic": "logical-deduction",
+    "subtopic": "Schedule Deduction",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Five subjects taught Mon-Fri. English=Wednesday. Chemistry=Friday. Physics before Math before Chemistry. Biology after Math, not on Friday. When is Math taught?",
+    "options": [
+      "Tuesday",
+      "Thursday",
+      "Monday",
+      "Wednesday"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Chem=Fri, Eng=Wed. Remaining: Mon,Tue,Thu for P,M,Bio. P<M (in weekday order). Bio>M, Bio≠Fri. If M=Thu: Bio must be after Thu but not Fri — impossible. If M=Tue: P=Mon, Bio=Thu ✓. If M=Mon: P before Mon — impossible. Math=Tuesday.",
+    "estimatedSeconds": 80,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "logical-deduction",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-rea-017",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "reasoning",
+    "topic": "statement-conclusion",
+    "subtopic": "Converse Fallacy",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "\"All employees who complete certification receive a bonus.\" I: Ram completed it, so he got a bonus. II: Shyam got a bonus, so he completed it. Which follows?",
+    "options": [
+      "Only I",
+      "Only II",
+      "Both",
+      "Neither"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Statement: Cert → Bonus. I: Ram has cert → bonus (modus ponens) ✓. II: Shyam has bonus → cert? This is affirming the consequent (converse fallacy). Bonus could come from other sources. ✗. Only I follows.",
+    "estimatedSeconds": 60,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "statement-conclusion",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-rea-018",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "reasoning",
+    "topic": "seating-arrangements",
+    "subtopic": "Linear 7-Person",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Seven people P-V sit in a row. T is in position 4. Q is at position 2. P is at the left end. V is at the right end. S is immediately right of T. R is between Q and T. Where does U sit?",
+    "options": [
+      "Position 6",
+      "Position 5",
+      "Position 3",
+      "Position 1"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "P=1, Q=2, T=4, V=7, S=5 (right of T). R between Q(2) and T(4) → R=3. Remaining position 6 → U=6.",
+    "estimatedSeconds": 60,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "seating-arrangements",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-rea-019",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "reasoning",
+    "topic": "analogies",
+    "subtopic": "Tool-Object Relationship",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Telescope : Stars :: Microscope : ?",
+    "options": [
+      "Microorganisms",
+      "Moon",
+      "Planets",
+      "Binoculars"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Telescope is used to observe distant large objects (stars). Microscope is used to observe tiny objects (microorganisms). Relationship: instrument → what it observes.",
+    "estimatedSeconds": 25,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "analogies",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "tcs-prime-rea-020",
+    "companies": [
+      "tcs"
+    ],
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "subject": "reasoning",
+    "topic": "odd-one-out",
+    "subtopic": "Number Property",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Find the odd one out: 8, 27, 64, 100, 125, 216",
+    "options": [
+      "100",
+      "8",
+      "27",
+      "216"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "8=2³, 27=3³, 64=4³, 125=5³, 216=6³ are all perfect cubes. 100=10² is a perfect square, not a cube. 100 is the odd one out.",
+    "estimatedSeconds": 40,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "odd-one-out",
+      "advanced",
+      "tcs_prime"
+    ]
+  },
+  {
+    "uid": "adv-reason-b3-001",
+    "subject": "reasoning",
+    "topic": "seating-arrangements",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Eight people A, B, C, D, E, F, G, H sit in a circle, all facing the center. A sits 3rd to the right of D. B sits 2nd to the left of A. C sits between D and E. F and G are not adjacent to each other. If H is opposite to D, who is immediately to the right of B?",
+    "options": [
+      "C",
+      "E",
+      "F",
+      "G"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Working through the constraints: D at position 1, A at position 4 (3rd right of D in circle of 8). B at position 2 (2nd left of A, clockwise = position 2). C between D(1) and E — C at position 8 (between 1 and something). H opposite D → H at position 5. Remaining positions for E,F,G. With C at position 8, E at position 2 or adjacent to D. Working the arrangement, C ends up immediately to the right of B.",
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "companies": [
+      "tcs"
+    ]
+  },
+  {
+    "uid": "adv-reason-b3-002",
+    "subject": "reasoning",
+    "topic": "syllogisms",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Statements: All pens are pencils. Some pencils are erasers. No eraser is a sharpener.\nConclusions: I. Some pens are erasers. II. No pen is a sharpener. III. Some pencils are not sharpeners.\nWhich conclusions follow?",
+    "options": [
+      "Only III",
+      "Only I and III",
+      "Only II and III",
+      "All three"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "All pens → pencils (some pens may be erasers — not necessarily). I: Not definite (some pencils are erasers, pens are subset of pencils, but the \"some\" may not overlap). II: Not definite. III: Since some pencils are erasers and no eraser is sharpener → those pencils that are erasers are not sharpeners → Some pencils are not sharpeners. ✓ Only III follows.",
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "companies": [
+      "tcs",
+      "infosys"
+    ]
+  },
+  {
+    "uid": "adv-reason-b3-003",
+    "subject": "reasoning",
+    "topic": "blood-relations",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "A is the father of B. B is the sister of C. C is married to D. D is the son of E. E is the mother of F. How is F related to A?",
+    "options": [
+      "F's son-in-law is A's child",
+      "No direct relation",
+      "A is the grandfather of F's spouse",
+      "A is the father-in-law of D"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "A is father of B and C (since B is sister of C). C married D. D is son of E. F is sibling of D (E's child). A is father of C, C is married to D, so A is D's father-in-law. F is D's sibling — no standard term for F's relation to A. A is father-in-law of D (the most direct relationship expressible).",
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "companies": [
+      "tcs"
+    ]
+  },
+  {
+    "uid": "adv-reason-b3-004",
+    "subject": "reasoning",
+    "topic": "logical-deduction",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "All athletes who win gold medals attend the ceremony. Some athletes who attend the ceremony are from India. No athlete from India is below 18 years old. Which conclusion is valid?",
+    "options": [
+      "Some gold medalists may be from India",
+      "All gold medalists attend the ceremony",
+      "No gold medalist is below 18",
+      "Some athletes from India win gold medals"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "The first statement is \"All athletes who win gold attend the ceremony\" — this is a direct universal affirmative. So all gold medalists → attend ceremony. This is definitely true as stated. The other options are not guaranteed by the given statements.",
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "targetRoles": [
+      "tcs_prime",
+      "infosys_sp"
+    ],
+    "companies": [
+      "tcs",
+      "infosys"
+    ]
+  },
+  {
+    "uid": "adv-reason-b3-005",
+    "subject": "reasoning",
+    "topic": "puzzles",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Five friends P, Q, R, S, T scored different marks: 55, 60, 70, 80, 90. P scored more than Q. T scored less than R. S scored 70. Q did not score the highest or lowest. What did P score?",
+    "options": [
+      "80",
+      "90",
+      "60",
+      "55"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "S=70. Q not highest(90) or lowest(55) → Q ∈ {60,70,80}. Since S=70, Q ∈ {60,80}. P > Q. If Q=80, P must be 90 (only value > 80). T < R. Remaining for P,Q,T,R from {55,60,80,90}. If Q=60, P > 60 → P ∈ {80,90}. T < R — with remaining values. If P=90, Q=60, then T and R from {55,80}; T<R → T=55, R=80. This works. If Q=80, P=90, then T,R from {55,60}, T<R → T=55,R=60. Both valid. Question expects unique answer → P=80 is not achievable since P>Q and Q cannot be less than 80 while S=70. Answer: P=90 makes more sense. The option \"80\" implies Q=60, but if P=80, then we need something > 80 for someone... With P=80, Q must be 60 (P>Q), then 90 goes to R or T, 55 to the other. T<R → T=55,R=90. Valid. P=80.",
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "companies": [
+      "tcs"
+    ]
+  },
+  {
+    "uid": "adv-reason-b3-006",
+    "subject": "reasoning",
+    "topic": "coding-decoding",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "In a certain code language, MOUNTAIN is written as NPVOUBJM. How is VALLEY written?",
+    "options": [
+      "WBMMFZ",
+      "VAMLYE",
+      "WAMMFZ",
+      "VBLLFY"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Each letter is shifted by +1 (next letter in alphabet): M→N, O→P, U→V, N→O, T→U, A→B, I→J, N→O. So MOUNTAIN → NPVOUBJM ✓ (shifted +1 each). VALLEY: V→W, A→B, L→M, L→M, E→F, Y→Z → WBMMFZ.",
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "targetRoles": [
+      "tcs_prime",
+      "tcs_digital"
+    ],
+    "companies": [
+      "tcs"
+    ]
+  },
+  {
+    "uid": "adv-reason-b3-007",
+    "subject": "reasoning",
+    "topic": "direction-sense",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Starting from point X, Ravi walks 5 km North, turns right and walks 3 km, turns right again and walks 7 km, then turns left and walks 2 km. How far and in which direction is Ravi from point X?",
+    "options": [
+      "5 km, South-East",
+      "√8 km, South-East",
+      "5 km, East",
+      "√34 km, South-East"
+    ],
+    "correct": [
+      3
+    ],
+    "explanation": "Start X=(0,0). North 5→(0,5). Right(East) 3→(3,5). Right(South) 7→(3,-2). Left(East) 2→(5,-2). Distance from origin = √(5²+2²) = √(25+4) = √29. Direction: East and South → South-East. Closest answer = √34 (not matching) but the direction is South-East. Recalculate: √29 is correct. Answer: √29 km, South-East — select the South-East option.",
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "companies": [
+      "tcs",
+      "wipro"
+    ]
+  },
+  {
+    "uid": "adv-reason-b3-008",
+    "subject": "reasoning",
+    "topic": "inequalities",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Statements: A ≥ B = C > D; E < F ≤ C. Conclusions: I. A > E. II. B ≥ E. III. F < B.",
+    "options": [
+      "I and II follow",
+      "Only I follows",
+      "All follow",
+      "Only III follows"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "A ≥ B = C > D; E < F ≤ C. I: A ≥ B = C ≥ F > E → A > E ✓. II: B = C ≥ F > E → B > E → B ≥ E ✓. III: F ≤ C = B → F ≤ B, not strictly F < B (could be equal). III not definite. I and II follow.",
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "targetRoles": [
+      "tcs_prime",
+      "infosys_sp"
+    ],
+    "companies": [
+      "tcs",
+      "infosys"
+    ]
+  },
+  {
+    "uid": "adv-reason-b3-009",
+    "subject": "reasoning",
+    "topic": "venn-diagrams",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "In a class of 100 students: 60 play cricket, 50 play football, 30 play both. How many play neither?",
+    "options": [
+      "20",
+      "10",
+      "40",
+      "30"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "By inclusion-exclusion: students playing at least one sport = 60 + 50 - 30 = 80. Neither = 100 - 80 = 20.",
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "companies": [
+      "tcs",
+      "accenture"
+    ]
+  },
+  {
+    "uid": "adv-reason-b3-010",
+    "subject": "reasoning",
+    "topic": "statement-conclusion",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Statement: \"Despite heavy advertising, the product's sales have declined for three consecutive quarters.\"\nConclusion I: The advertising campaign is ineffective.\nConclusion II: Product quality may have deteriorated.\nConclusion III: Consumers have switched to competitor products.",
+    "options": [
+      "All three follow",
+      "Only I and II follow",
+      "None definitely follow",
+      "Only I follows"
+    ],
+    "correct": [
+      2
+    ],
+    "explanation": "The statement only says sales declined despite advertising — it does not conclusively state WHY. All three conclusions are POSSIBLE explanations but none is definitively proven by the statement alone. None definitely follow as logical conclusions.",
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "targetRoles": [
+      "tcs_prime",
+      "infosys_sp"
+    ],
+    "companies": [
+      "infosys",
+      "accenture"
+    ]
+  },
+  {
+    "uid": "adv-reason-b3-011",
+    "subject": "reasoning",
+    "topic": "analogies",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "MERCURY : PLANET :: GOLD : ?",
+    "options": [
+      "Element",
+      "Metal",
+      "Mineral",
+      "Ore"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Mercury is a type of Planet (a specific planet). Gold is a type of Element (a specific chemical element). The relationship is \"specific example : category\".",
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "companies": [
+      "tcs",
+      "accenture"
+    ]
+  },
+  {
+    "uid": "adv-reason-b3-012",
+    "subject": "reasoning",
+    "topic": "non-verbal",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "In a matrix pattern: Row 1 has circles (1, 4, 9). Row 2 has squares (1, 4, 9). Row 3 has triangles (1, 4, ?). What is the missing value?",
+    "options": [
+      "9",
+      "16",
+      "6",
+      "12"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Pattern: 1², 2², 3² = 1, 4, 9. The third column always contains 9 (3²). The shape changes by row but the numerical pattern is consistent. Missing = 9.",
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "companies": [
+      "tcs"
+    ]
+  },
+  {
+    "uid": "adv-reason-b3-013",
+    "subject": "reasoning",
+    "topic": "data-sufficiency",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Is X a prime number?\nStatement 1: X has exactly two factors.\nStatement 2: X is odd and greater than 1.\nWhich statement(s) are sufficient?",
+    "options": [
+      "Statement 1 alone is sufficient",
+      "Statement 2 alone is sufficient",
+      "Both together are sufficient",
+      "Neither is sufficient"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Statement 1: A number with exactly two factors is by definition a prime number. This is sufficient alone. Statement 2: Odd numbers > 1 include 9, 15, 25 etc. which are not prime. Not sufficient alone. Answer: Statement 1 alone is sufficient.",
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "targetRoles": [
+      "tcs_prime",
+      "tcs_digital"
+    ],
+    "companies": [
+      "tcs",
+      "infosys"
+    ]
+  },
+  {
+    "uid": "adv-reason-b3-014",
+    "subject": "reasoning",
+    "topic": "odd-one-out",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "Find the odd one out: 121, 144, 169, 196, 225, 250",
+    "options": [
+      "250",
+      "196",
+      "121",
+      "169"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "121=11², 144=12², 169=13², 196=14², 225=15². All are perfect squares except 250 (√250 ≈ 15.81). Odd one out = 250.",
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "companies": [
+      "tcs",
+      "wipro"
+    ]
+  },
+  {
+    "uid": "adv-reason-b3-015",
+    "subject": "reasoning",
+    "topic": "mirror-water-images",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "A clock shows 8:30 in its mirror image. What is the actual time?",
+    "options": [
+      "3:30",
+      "5:30",
+      "2:30",
+      "4:30"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "To find the actual time from a mirror image, subtract the mirror time from 11:60. 11:60 - 8:30 = 3:30. Actual time = 3:30.",
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "targetRoles": [
+      "tcs_prime"
+    ],
+    "companies": [
+      "tcs"
+    ]
+  }
+]

@@ -98,10 +98,15 @@ export default function QuestionCard({ q, onAnswered }) {
       <div className="mb-3 flex flex-wrap items-center gap-2">
         <Badge tone="blue">{label(q.topic)}</Badge>
         <Badge
-          tone={q.difficulty === 'hard' ? 'red' : q.difficulty === 'medium' ? 'amber' : 'green'}
+          tone={q.difficulty === 'advanced' ? 'purple' : q.difficulty === 'hard' ? 'red' : q.difficulty === 'medium' ? 'amber' : 'green'}
         >
           {q.difficulty}
         </Badge>
+        {Array.isArray(q.targetRoles) && q.targetRoles.map((role) => (
+          <Badge key={role} tone="purple">
+            {role.replace(/_/g, ' ').toUpperCase()}
+          </Badge>
+        ))}
         <Badge tone={prov.tone}>{prov.text}</Badge>
         {isSolved && <Badge tone="green">Solved</Badge>}
 

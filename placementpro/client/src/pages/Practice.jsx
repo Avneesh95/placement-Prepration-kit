@@ -41,6 +41,7 @@ export default function Practice() {
     company: parseArrayParam(sp.get('company')),
     subject: parseArrayParam(sp.get('subject')),
     topic: parseArrayParam(sp.get('topic')),
+    targetRole: parseArrayParam(sp.get('targetRole')),
     difficulty: parseArrayParam(sp.get('difficulty')),
     status: parseArrayParam(sp.get('status')),
     bookmarked: sp.get('bookmarked') || '',
@@ -56,6 +57,7 @@ export default function Practice() {
     company: f.company,
     subject: f.subject,
     topic: f.topic,
+    targetRole: f.targetRole,
     difficulty: f.difficulty,
     status: f.status,
     bookmarked: f.bookmarked,
@@ -141,6 +143,19 @@ export default function Practice() {
     { value: 'easy', label: 'Easy' },
     { value: 'medium', label: 'Medium' },
     { value: 'hard', label: 'Hard' },
+    { value: 'advanced', label: 'Advanced (Prime / SP)' },
+  ];
+
+  const roleOptions = [
+    { value: 'tcs_prime', label: 'TCS Prime' },
+    { value: 'tcs_digital', label: 'TCS Digital' },
+    { value: 'tcs_ninja', label: 'TCS Ninja' },
+    { value: 'infosys_sp', label: 'Infosys Specialist Programmer' },
+    { value: 'infosys_se', label: 'Infosys Systems Engineer' },
+    { value: 'capgemini_exceller', label: 'Capgemini Exceller' },
+    { value: 'accenture_ase', label: 'Accenture ASE / FSE' },
+    { value: 'wipro_turbo', label: 'Wipro Turbo' },
+    { value: 'cognizant_elevate', label: 'Cognizant GenC Elevate' },
   ];
 
   const statusOptions = [
@@ -165,6 +180,10 @@ export default function Practice() {
     f.company.forEach((c) => {
       const found = companyOptions.find((o) => o.value === c);
       chips.push({ group: 'company', groupLabel: 'Company', value: c, label: found?.label || c.toUpperCase() });
+    });
+    f.targetRole.forEach((r) => {
+      const found = roleOptions.find((o) => o.value === r);
+      chips.push({ group: 'targetRole', groupLabel: 'Role', value: r, label: found?.label || r });
     });
     f.status.forEach((st) => {
       const found = statusOptions.find((o) => o.value === st);
@@ -287,6 +306,16 @@ export default function Practice() {
               />
             </div>
 
+            {/* Multi-Select: Role / Track */}
+            <div className="w-56">
+              <MultiSelect
+                label="Role / Track"
+                options={roleOptions}
+                selected={f.targetRole}
+                onChange={(val) => setFilter('targetRole', val)}
+              />
+            </div>
+
             {/* Bookmarked Only Toggle */}
             <label className="flex min-h-[38px] cursor-pointer items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 text-xs font-semibold text-slate-700 hover:bg-slate-50 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-200">
               <input
@@ -394,6 +423,16 @@ export default function Practice() {
                   options={difficultyOptions}
                   selected={f.difficulty}
                   onChange={(val) => setFilter('difficulty', val)}
+                />
+              </div>
+
+              <div>
+                <label className="font-bold text-slate-700 dark:text-gray-300 block mb-1">Role / Track</label>
+                <MultiSelect
+                  label="Role / Track"
+                  options={roleOptions}
+                  selected={f.targetRole}
+                  onChange={(val) => setFilter('targetRole', val)}
                 />
               </div>
 

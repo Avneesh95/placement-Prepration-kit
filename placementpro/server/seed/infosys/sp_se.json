@@ -1,0 +1,146 @@
+[
+  {
+    "uid": "infy-sp-cs-001",
+    "companies": [
+      "infosys"
+    ],
+    "targetRoles": [
+      "infosys_sp"
+    ],
+    "subject": "cs",
+    "topic": "data-structures",
+    "subtopic": "Disjoint Set Union (Union-Find) with Rank and Path Compression",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "What is the amortized time complexity per operation for M union/find operations on N elements when implementing Disjoint Set Union (DSU) with both Path Compression and Union by Rank?",
+    "options": [
+      "O(α(N)), where α is the inverse Ackermann function",
+      "O(log N)",
+      "O(1) strictly",
+      "O(log* N)"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Tarjan's bound for DSU.\nUsing both path compression and union by rank guarantees that a sequence of M operations on N elements takes O(M × α(N)) time.\nThe amortized complexity per operation is O(α(N)), where α(N) is the inverse Ackermann function, which grows so slowly that α(N) ≤ 4 for all practical values of N up to the number of atoms in the universe.",
+    "estimatedSeconds": 65,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "data-structures",
+      "advanced",
+      "infosys_sp"
+    ]
+  },
+  {
+    "uid": "infy-se-quant-001",
+    "companies": [
+      "infosys"
+    ],
+    "targetRoles": [
+      "infosys_se"
+    ],
+    "subject": "aptitude",
+    "topic": "clocks-calendars",
+    "subtopic": "Angle Between Clock Hands",
+    "difficulty": "medium",
+    "type": "mcq_single",
+    "text": "What is the exact acute angle between the hour hand and the minute hand of a clock at 3:40?",
+    "options": [
+      "130°",
+      "120°",
+      "140°",
+      "135°"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Angular position formula: Angle = |30H - 5.5M|\nHere H = 3, M = 40.\nStep 1: 30 × 3 = 90°.\nStep 2: 5.5 × 40 = 220°.\nStep 3: |90 - 220| = |-130| = 130°.\nAcute angle is 130°.",
+    "estimatedSeconds": 50,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "clocks-calendars",
+      "medium",
+      "infosys_se"
+    ]
+  },
+  {
+    "uid": "infy-cs-003",
+    "companies": [
+      "infosys"
+    ],
+    "targetRoles": [
+      "infosys_sp"
+    ],
+    "subject": "cs",
+    "topic": "data-structures",
+    "subtopic": "Disjoint Set Union (DSU) with Path Compression",
+    "difficulty": "advanced",
+    "type": "mcq_single",
+    "text": "When implementing a Disjoint Set Union (DSU / Union-Find) structure with both union-by-rank and path compression heuristics, what is the amortized time complexity per operation for M operations on N elements?",
+    "options": [
+      "O(α(N)), where α is the inverse Ackermann function, effectively constant (<= 4) for all practical values.",
+      "O(log N)",
+      "O(N log N)",
+      "O(1) strict worst-case"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Inverse Ackermann Function in DSU.\nTarjan (1975) proved that combining path compression (flattening tree pointers during find) with union-by-rank (attaching shorter tree under taller root) achieves an amortized bound of O(M × α(N)) for M operations on N elements.\nThe inverse Ackermann function α(N) grows so unimaginably slowly that α(10^80) < 5 (greater than the number of atoms in the observable universe).",
+    "estimatedSeconds": 60,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "data-structures",
+      "advanced",
+      "infosys_sp"
+    ]
+  },
+  {
+    "uid": "infy-apt-003",
+    "companies": [
+      "infosys"
+    ],
+    "targetRoles": [
+      "infosys_se"
+    ],
+    "subject": "aptitude",
+    "topic": "time-work",
+    "subtopic": "Man-Hours and Efficiency",
+    "difficulty": "medium",
+    "type": "mcq_single",
+    "text": "If 15 programmers can write 45 modules in 12 days working 8 hours a day, how many days will 10 programmers take to write 60 modules working 9 hours a day?",
+    "options": [
+      "21.33 days",
+      "24 days",
+      "18 days",
+      "16 days"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Using the work formula: (M1 × D1 × H1) / W1 = (M2 × D2 × H2) / W2.\n(15 × 12 × 8) / 45 = (10 × D2 × 9) / 60.\nLeft side: (1440) / 45 = 32.\nRight side: (90 × D2) / 60 = 1.5 × D2.\n32 = 1.5 × D2  =>  D2 = 32 / 1.5 = 64/3 ≈ 21.33 days.",
+    "estimatedSeconds": 70,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "time-work",
+      "medium",
+      "infosys_se"
+    ]
+  }
+]

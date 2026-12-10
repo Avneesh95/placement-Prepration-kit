@@ -46,6 +46,7 @@ export function SqlList() {
             <option value="easy">Easy</option>
             <option value="medium">Medium</option>
             <option value="hard">Hard</option>
+            <option value="advanced">Advanced</option>
           </select>
         </div>
         <div>
@@ -89,7 +90,7 @@ export function SqlList() {
                   ) : q.userState.attempted ? (
                     <Badge tone="amber">Tried</Badge>
                   ) : null}
-                  <Badge tone={q.difficulty === 'hard' ? 'red' : q.difficulty === 'medium' ? 'amber' : 'green'}>
+                  <Badge tone={q.difficulty === 'advanced' ? 'purple' : q.difficulty === 'hard' ? 'red' : q.difficulty === 'medium' ? 'amber' : 'green'}>
                     {q.difficulty}
                   </Badge>
                 </div>

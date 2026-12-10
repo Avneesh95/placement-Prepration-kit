@@ -1,0 +1,110 @@
+[
+  {
+    "uid": "cog-elevate-tech-001",
+    "companies": [
+      "cognizant"
+    ],
+    "targetRoles": [
+      "cognizant_elevate"
+    ],
+    "subject": "cs",
+    "topic": "dbms",
+    "subtopic": "Clustered vs Non-Clustered Indexes",
+    "difficulty": "medium",
+    "type": "mcq_single",
+    "text": "In relational database management systems, what is the primary structural difference between a clustered index and a non-clustered index on a table?",
+    "options": [
+      "A clustered index dictates the physical storage order of the actual data rows on disk, so a table can have only one clustered index; non-clustered indexes store pointers/row locators and a table can have multiple.",
+      "A clustered index stores data in RAM whereas non-clustered indexes are written to disk.",
+      "A clustered index can only be created on foreign keys whereas non-clustered indexes are created on primary keys.",
+      "A non-clustered index reorders table rows physically every time an insert occurs."
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Relational indexing mechanics.\nA clustered index sorts and stores the actual data rows in the table at the leaf level based on its key values. Because physical rows can only be sorted in one order, there can be only one clustered index per table.\nA non-clustered index is a separate B-tree structure whose leaf nodes contain index key values and row pointers (bookmarks or primary key references) pointing to the actual data location.",
+    "estimatedSeconds": 60,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "dbms",
+      "medium",
+      "cognizant_elevate"
+    ]
+  },
+  {
+    "uid": "cog-cs-003",
+    "companies": [
+      "cognizant"
+    ],
+    "targetRoles": [
+      "cognizant_elevate"
+    ],
+    "subject": "cs",
+    "topic": "data-structures",
+    "subtopic": "Stack Monotonic Pattern",
+    "difficulty": "hard",
+    "type": "mcq_single",
+    "text": "In the Next Greater Element (NGE) algorithm using a monotonic stack on an array of size N, what is the total number of stack push and pop operations performed across the entire algorithm execution?",
+    "options": [
+      "At most 2N operations (each element pushed at most once and popped at most once), resulting in O(N) overall time complexity.",
+      "O(N²) operations in the worst-case of descending arrays.",
+      "O(N log N) operations.",
+      "O(1) operations."
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Monotonic stack amortized efficiency.\nAlthough a nested while-loop pops elements from the stack, every array element is pushed onto the stack exactly once and popped at most once throughout the entire run.\nTotal pushes = N; total pops <= N.\nTherefore, the total operations <= 2N, guaranteeing strictly O(N) linear time complexity.",
+    "estimatedSeconds": 60,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "data-structures",
+      "hard",
+      "cognizant_elevate"
+    ]
+  },
+  {
+    "uid": "cog-rea-003",
+    "companies": [
+      "cognizant"
+    ],
+    "targetRoles": [
+      "cognizant_genc"
+    ],
+    "subject": "reasoning",
+    "topic": "syllogisms",
+    "subtopic": "Complementary Pairs Either-Or",
+    "difficulty": "medium",
+    "type": "mcq_single",
+    "text": "Statements: Some phones are laptops. No laptop is a tablet.\nConclusions:\nI. Some phones are tablets.\nII. No phone is a tablet.\n\nWhich option correctly describes the relationship between the conclusions?",
+    "options": [
+      "Either I or II follows",
+      "Neither I nor II follows",
+      "Only I follows",
+      "Only II follows"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Either-Or complementary pair in syllogisms.\nConditions for Either-Or:\n1. Both conclusions share the exact same subject and predicate (\"phones\" and \"tablets\").\n2. Both individual conclusions are uncertain / false on their own.\n3. They form a complementary pair: \"Some\" (particular affirmative, I) and \"No\" (universal negative, E).\nSince two disjoint sets cannot be both partially intersecting and completely disjoint at the same time, exactly one of them must hold true in any valid Venn interpretation.\nTherefore, Either I or II follows.",
+    "estimatedSeconds": 65,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "syllogisms",
+      "medium",
+      "cognizant_genc"
+    ]
+  }
+]

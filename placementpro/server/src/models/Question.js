@@ -9,7 +9,8 @@ const s = new mongoose.Schema({
   topic: { type: String, required: true, index: true },
   subtopic: String,
   type: { type: String, enum: ['mcq_single', 'mcq_multi', 'numeric', 'sql', 'coding'], required: true },
-  difficulty: { type: String, enum: ['easy', 'medium', 'hard'], required: true, index: true },
+  targetRoles: { type: [String], default: [], index: true },
+  difficulty: { type: String, enum: ['easy', 'medium', 'hard', 'advanced'], required: true, index: true },
   text: { type: String, required: true },
   options: [String],
   correct: { type: [Number], default: undefined },          // option indexes (mcq)

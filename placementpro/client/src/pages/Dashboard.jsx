@@ -133,6 +133,12 @@ export default function Dashboard() {
               <span>Continue Prep</span>
             </Btn>
           </Link>
+          <Link to="/advanced">
+            <Btn className="!rounded-full bg-purple-600 hover:bg-purple-700 text-white shadow-md shadow-purple-500/25">
+              <Zap className="h-4 w-4" />
+              <span>Advanced / Prime</span>
+            </Btn>
+          </Link>
           <Link to="/mocks">
             <Btn variant="accent" className="!rounded-full shadow-md shadow-orange-500/25">
               <Timer className="h-4 w-4" />

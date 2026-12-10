@@ -68,6 +68,9 @@ const listQuery = z.object({
   subject: z.union([z.string(), z.array(z.string())]).optional(),
   category: z.union([z.string(), z.array(z.string())]).optional(),
   topic: z.union([z.string(), z.array(z.string())]).optional(),
+  targetRole: z.union([z.string(), z.array(z.string())]).optional(),
+  targetRoles: z.union([z.string(), z.array(z.string())]).optional(),
+  role: z.union([z.string(), z.array(z.string())]).optional(),
   difficulty: z.union([z.string(), z.array(z.string())]).optional(),
   type: z.union([z.string(), z.array(z.string())]).optional(),
   provenance: z.union([z.string(), z.array(z.string())]).optional(),
@@ -103,6 +106,10 @@ async function buildFilter(userId, p, base = {}) {
 
   if (topics.length === 1) f.topic = topics[0];
   else if (topics.length > 1) f.topic = { $in: topics };
+
+  const targetRoles = parseMultiParam(p.targetRoles || p.targetRole || p.role);
+  if (targetRoles.length === 1) f.targetRoles = targetRoles[0];
+  else if (targetRoles.length > 1) f.targetRoles = { $in: targetRoles };
 
   if (difficulties.length === 1) f.difficulty = difficulties[0];
   else if (difficulties.length > 1) f.difficulty = { $in: difficulties };

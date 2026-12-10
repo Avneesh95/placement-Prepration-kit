@@ -1,0 +1,110 @@
+[
+  {
+    "uid": "acc-ase-tech-001",
+    "companies": [
+      "accenture"
+    ],
+    "targetRoles": [
+      "accenture_ase"
+    ],
+    "subject": "cs",
+    "topic": "algorithms",
+    "subtopic": "Bit Manipulation for Power of Two",
+    "difficulty": "medium",
+    "type": "mcq_single",
+    "text": "Which C expression evaluates to true (non-zero) if and only if positive integer n is an exact power of two?",
+    "options": [
+      "(n > 0) && ((n & (n - 1)) == 0)",
+      "(n > 0) && ((n | (n - 1)) == 0)",
+      "(n & (n + 1)) == 0",
+      "n ^ (n - 1) == 0"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Concept: Brian Kernighan bitwise trick.\nIf n is a power of 2, its binary representation has exactly one bit set (e.g. 8 is 1000_2).\nn - 1 turns that bit off and turns all trailing zeros into ones (7 is 0111_2).\nTaking the bitwise AND: `n & (n - 1)` equals 0 (1000 & 0111 = 0000).\nFor any non-power of two with multiple set bits, `n & (n - 1)` will still have remaining set bits and thus not equal 0.\nCombined with `n > 0` to exclude zero, `(n > 0) && ((n & (n - 1)) == 0)` accurately checks powers of two.",
+    "estimatedSeconds": 50,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "algorithms",
+      "medium",
+      "accenture_ase"
+    ]
+  },
+  {
+    "uid": "acc-cs-003",
+    "companies": [
+      "accenture"
+    ],
+    "targetRoles": [
+      "accenture_ase"
+    ],
+    "subject": "cs",
+    "topic": "dbms",
+    "subtopic": "SQL Joins and NULL Handling",
+    "difficulty": "medium",
+    "type": "mcq_single",
+    "text": "Table A has 4 rows with IDs: (1, 1, 2, NULL). Table B has 3 rows with IDs: (1, 2, NULL). How many rows will the query `SELECT * FROM A INNER JOIN B ON A.id = B.id` return?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "Understanding SQL INNER JOIN with duplicates and NULLs:\n- ID 1 in A appears 2 times; ID 1 in B appears 1 time -> 2 × 1 = 2 rows.\n- ID 2 in A appears 1 time; ID 2 in B appears 1 time -> 1 × 1 = 1 row.\n- In SQL three-valued logic, `NULL = NULL` evaluates to UNKNOWN, not TRUE. Therefore, NULL rows never match in an equality join.\nTotal matched rows = 2 + 1 = 3.",
+    "estimatedSeconds": 60,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "dbms",
+      "medium",
+      "accenture_ase"
+    ]
+  },
+  {
+    "uid": "acc-apt-003",
+    "companies": [
+      "accenture"
+    ],
+    "targetRoles": [
+      "accenture_ase"
+    ],
+    "subject": "aptitude",
+    "topic": "speed-distance",
+    "subtopic": "Circular Track Overlap",
+    "difficulty": "hard",
+    "type": "mcq_single",
+    "text": "Two cyclists A and B start simultaneously from the same point on a 720m circular track in opposite directions at 9 m/s and 6 m/s. How many seconds elapse before they meet for the first time, and after how many total seconds do they meet at the starting point?",
+    "options": [
+      "48 seconds; 240 seconds",
+      "40 seconds; 120 seconds",
+      "48 seconds; 180 seconds",
+      "36 seconds; 240 seconds"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "1. First meeting anywhere on track (opposite direction):\nRelative speed = 9 + 6 = 15 m/s.\nTime = 720 / 15 = 48 seconds.\n2. Meeting at the starting point:\nTime for A to complete 1 lap = 720 / 9 = 80 s.\nTime for B to complete 1 lap = 720 / 6 = 120 s.\nLCM(80, 120) = 240 seconds.\nAnswer: 48 seconds and 240 seconds.",
+    "estimatedSeconds": 70,
+    "marks": 2,
+    "negativeMarks": 0.5,
+    "provenance": "high_priority_practice",
+    "verificationStatus": "original",
+    "sourceTitle": "Original high-priority practice question created for HelloPrep Placement Preparation",
+    "tags": [
+      "speed-distance",
+      "hard",
+      "accenture_ase"
+    ]
+  }
+]

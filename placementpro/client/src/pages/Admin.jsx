@@ -392,6 +392,7 @@ export default function Admin() {
               <option value="easy">Easy</option>
               <option value="medium">Medium</option>
               <option value="hard">Hard</option>
+              <option value="advanced">Advanced</option>
             </select>
 
             <select
@@ -446,7 +447,7 @@ export default function Admin() {
                       </td>
                       <td className="px-4 py-3">
                         <Badge
-                          tone={q.difficulty === 'hard' ? 'red' : q.difficulty === 'medium' ? 'amber' : 'green'}
+                          tone={q.difficulty === 'advanced' ? 'purple' : q.difficulty === 'hard' ? 'red' : q.difficulty === 'medium' ? 'amber' : 'green'}
                         >
                           {q.difficulty}
                         </Badge>
@@ -726,6 +727,7 @@ export default function Admin() {
                     <option value="easy">Easy</option>
                     <option value="medium">Medium</option>
                     <option value="hard">Hard</option>
+                    <option value="advanced">Advanced</option>
                   </select>
                 </div>
               </div>

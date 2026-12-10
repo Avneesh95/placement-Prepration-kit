@@ -1,7 +1,7 @@
 const PROV = ['verified_pyq', 'official_sample', 'memory_based', 'practice', 'high_priority_practice'];
 const SUBJ = ['aptitude', 'reasoning', 'english', 'cs', 'coding', 'sql'];
 const TYPES = ['mcq_single', 'mcq_multi', 'numeric', 'sql', 'coding'];
-const DIFF = ['easy', 'medium', 'hard'];
+const DIFF = ['easy', 'medium', 'hard', 'advanced'];
 function validateQuestion(q, { companies, topics }) {
   const e = []; const id = q.uid || '(no uid)'; const bad = (m) => e.push(`${id}: ${m}`);
   if (!q.uid) bad('missing uid');
